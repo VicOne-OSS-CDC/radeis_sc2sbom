@@ -1,4 +1,4 @@
-<a href="../../README.md">English</a> | <a href="README.zh-Hans.md">简体中文</a> | <a href="README.zh-Hant.md">繁體中文</a> | 日本語
+<a href="README.en.md">English</a> | <a href="../../README.md">简体中文</a> | <a href="README.zh-Hant.md">繁體中文</a> | 日本語
 
 <p align="center">
   <img src="../../docs/images/icon.png" alt="Sourcecode to SBOM" width="80">
